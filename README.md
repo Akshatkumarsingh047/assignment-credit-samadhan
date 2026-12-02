@@ -23,11 +23,6 @@ npm test        # verify the EMI logic
 npm run build   # production build
 ```
 
-## Structure
-- `src/emi.js` – calculation + validation (pure functions)
-- `src/EmiCalculator.jsx` – the component
-- `src/index.css` – Tailwind import + theme tokens (colors, fonts)
 
-## Share it
-- **GitHub:** `git init && git add . && git commit -m "EMI calculator"`, create a repo, then `git remote add origin <url> && git push -u origin main`.
-- **CodeSandbox:** import the repo via *Create → Import from GitHub*, or drag this folder in.
+
+
